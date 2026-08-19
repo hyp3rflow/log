@@ -111,7 +111,8 @@ function CodeBlock({
     <File
       file={file}
       options={{
-        theme: "pierre-dark",
+        theme: "pierre-light",
+        disableFileHeader: true,
         ...(unsafeCSS ? { unsafeCSS } : {}),
       }}
       style={{ margin: "1rem 0", borderRadius: "8px", overflow: "hidden" }}

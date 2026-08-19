@@ -81,10 +81,38 @@ a:hover {
   font-size: 0.875rem;
 }
 
+.markdown-body diffs-container {
+  --diffs-font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+}
+
 .markdown-body ul,
 .markdown-body ol {
   margin: 1rem 0;
   padding-left: 1.5rem;
+}
+
+.markdown-body li > ul,
+.markdown-body li > ol {
+  margin: 0.25rem 0;
+}
+
+.markdown-body ul {
+  list-style: none;
+}
+
+.markdown-body ul > li {
+  position: relative;
+}
+
+.markdown-body ul > li::before {
+  content: "";
+  position: absolute;
+  top: 0.7em;
+  left: -1rem;
+  width: 0.3em;
+  height: 0.3em;
+  border-radius: 50%;
+  background: currentColor;
 }
 
 .markdown-body li {
