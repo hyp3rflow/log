@@ -30,17 +30,17 @@ export default function Home() {
         <h1 className={css({ fontSize: "14px", fontWeight: 400, mb: "xs" })}>
           Yongwook Choi
         </h1>
-        <p className={css({ color: "textMuted" })}>Developer Experience Engineer</p>
+        <p className={css({ color: "textMuted" })}>Web / Developer Experience Engineer</p>
       </section>
 
       <section className={css({ mb: "xl" })}>
         <p className={css({ mb: "sm" })}>
           Builds internal bespoke toolkits and loves contributing open source
-          projects in Deno/web ecosystem.
+          projects.
         </p>
         <p className={css({ mb: "sm" })}>
-          Previously worked on design system, testprep, Santa (product), and
-          productivity utils as Frontend Engineer.
+          Previously worked on testprep, payment SDK, crypto exchange, and
+          productivity utils as a Web Engineer.
         </p>
         <p>Using Deno, TypeScript, and gRPC with Protocol buffers.</p>
       </section>
