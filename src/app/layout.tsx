@@ -32,6 +32,8 @@ export default function RootLayout({
       >
         <aside
           className={css({
+            position: "relative",
+            zIndex: 1,
             px: "16px",
             py: "16px",
             "@media (min-width: 768px)": {

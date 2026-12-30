@@ -1,4 +1,5 @@
 import { css } from "../../styled-system/css";
+import EmojiRain from "./EmojiRain";
 
 const projects = [
   {
@@ -25,7 +26,17 @@ const projects = [
 
 export default function Home() {
   return (
-    <div>
+    <div
+      className={css({
+        "& > section": { position: "relative", width: "fit-content", pointerEvents: "none" },
+        "& :is(h1, h2, p, li)": { width: "fit-content", pointerEvents: "auto" },
+        "@media (max-width: 640px) and (prefers-reduced-motion: no-preference)": {
+          paddingBottom: "34svh",
+        },
+      })}
+    >
+      <EmojiRain />
+
       <section className={css({ mb: "xl" })}>
         <h1 className={css({ fontSize: "14px", fontWeight: 400, mb: "xs" })}>
           Yongwook Choi

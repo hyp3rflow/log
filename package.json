@@ -12,7 +12,10 @@
   },
   "dependencies": {
     "@pierre/diffs": "^1.0.11",
+    "d3-contour": "^4.0.3",
+    "earcut": "^3.3.0",
     "gray-matter": "^4.0.3",
+    "matter-js": "^0.20.0",
     "next": "16.1.1",
     "next-mdx-remote": "^6.0.0",
     "react": "19.2.3",
@@ -20,10 +23,13 @@
     "react-markdown": "^10.1.0",
     "rehype-highlight": "^7.0.2",
     "rehype-raw": "^7.0.0",
-    "remark-gfm": "^4.0.1"
+    "remark-gfm": "^4.0.1",
+    "simplify-js": "^1.2.4"
   },
   "devDependencies": {
     "@pandacss/dev": "^1.8.0",
+    "@types/d3-contour": "^3.0.6",
+    "@types/matter-js": "^0.20.2",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
